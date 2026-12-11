@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>轉輪軍團 Reel Legion 隱私權政策 Privacy Policy</title>
+<style>body{font-family:-apple-system,"Noto Sans TC",sans-serif;max-width:720px;margin:2em auto;padding:0 1em;line-height:1.7;color:#222}h1{font-size:1.4em}h2{font-size:1.1em;margin-top:2em}</style>
+</head><body>
+<h1>轉輪軍團 Reel Legion 隱私權政策</h1>
+<p>生效日期：2026 年 12 月 11 日</p>
+<p>《轉輪軍團》（以下稱「本遊戲」）由開發者 GreenMer 提供。</p>
+<h2>我們收集的資料</h2>
+<p>本遊戲不會收集、儲存、傳送或分享任何個人資料或裝置資料。遊戲完全在你的裝置上離線執行，沒有帳號系統、沒有廣告、沒有分析或追蹤工具，也不會連線到任何伺服器。</p>
+<h2>遊戲進度</h2>
+<p>遊戲進度只存在當次開啟的畫面中，關閉應用程式後就會清除，不會上傳到任何地方。</p>
+<h2>兒童隱私</h2>
+<p>本遊戲不會收集任何人的資料，包括 13 歲以下的兒童。</p>
+<h2>政策變更</h2>
+<p>如果日後版本加入會處理資料的功能，我們會先更新本政策並修改生效日期。</p>
+<h2>聯絡方式</h2>
+<p>如有任何問題，請透過 Google Play 商店頁面上列出的開發者電子郵件與我們聯絡。</p>
+
+<hr>
+<h1>Reel Legion Privacy Policy</h1>
+<p>Effective date: December 11, 2026</p>
+<p>Reel Legion ("the game") is provided by the developer GreenMer.</p>
+<h2>Data we collect</h2>
+<p>The game does not collect, store, transmit or share any personal or device data. It runs entirely offline on your device, with no accounts, no ads, no analytics or tracking tools, and no connection to any server.</p>
+<h2>Game progress</h2>
+<p>Game progress only exists during the current session and is cleared when you close the app. It is never uploaded anywhere.</p>
+<h2>Children's privacy</h2>
+<p>The game does not collect data from anyone, including children under 13.</p>
+<h2>Changes to this policy</h2>
+<p>If a future version adds any feature that handles data, we will update this policy and its effective date first.</p>
+<h2>Contact</h2>
+<p>For any questions, contact us at the developer email address listed on the game's Google Play store page.</p>
+</body></html>
